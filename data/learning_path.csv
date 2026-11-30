@@ -10,11 +10,11 @@ id,track,repo,level,stack,build,skills,references
 9,2. Frontend with React and Next.js,react-starter-kit,beginner,"React, Vite, TypeScript",Your own reusable React starter,"Components, props, hooks, linting",https://github.com/kriasoft/react-starter-kit https://github.com/t3-oss/create-t3-turbo
 10,2. Frontend with React and Next.js,movie-explorer,beginner,"React, TMDB API",Search and browse movies with details pages,"Routing, data fetching, pagination",https://github.com/orifmilod/iCinema https://github.com/catherineisonline/movies-time
 11,2. Frontend with React and Next.js,crypto-screener,intermediate,"React, Tailwind",Live crypto price table with charts,"Polling, charts, context",
-12,2. Frontend with React and Next.js,next-blog-mdx,intermediate,"Next.js, MDX",Personal blog with tags and RSS,"SSG, MDX, SEO metadata",https://github.com/nelsonlaidev/nelsonlai.dev https://github.com/jahirfiquitiva/jahir.dev
+12,2. Frontend with React and Next.js,next-blog-mdx,intermediate,"Next.js, MDX",Personal blog with tags and RSS,"SSG, MDX, SEO metadata",https://github.com/nelsonlaidev/nelsonlai.dev https://github.com/thedevdavid/digital-garden
 13,2. Frontend with React and Next.js,admin-dashboard-ui,intermediate,"Next.js, shadcn/ui","Admin dashboard with tables, charts, dark mode","Layouts, data tables, theming",https://github.com/GreatStackDev/gocart https://github.com/nellavio/nellavio
 14,2. Frontend with React and Next.js,ecommerce-storefront,intermediate,"Next.js, Zustand",Storefront with cart and checkout UI,"Global state, server components",https://github.com/ntrix/amazin https://github.com/reliverse/relivator
 15,2. Frontend with React and Next.js,kanban-board,intermediate,"React, dnd-kit",Drag-and-drop task board,"Drag and drop, optimistic UI",https://github.com/drenlia-inc/agila
-16,2. Frontend with React and Next.js,component-library,advanced,"React, Storybook, tsup",Publishable UI component library,"Storybook, a11y, npm publishing",https://github.com/TailAdmin/vue-tailwind-admin-dashboard https://github.com/gonzalochale/chonza
+16,2. Frontend with React and Next.js,component-library,advanced,"React, Storybook, tsup",Publishable UI component library,"Storybook, a11y, npm publishing",https://github.com/TailAdmin/vue-tailwind-admin-dashboard https://github.com/MiladJoodi/SonoJS
 17,2. Frontend with React and Next.js,i18n-portfolio,intermediate,"Next.js, next-intl",Multilingual portfolio site,"i18n, routing, deployment",https://github.com/transitive-bullshit/nextjs-notion-starter-kit https://github.com/Evavic44/portfolio-ideas
 18,2. Frontend with React and Next.js,pwa-notes,intermediate,"React, Workbox",Offline-first notes PWA,"Service workers, IndexedDB",
 19,2. Frontend with React and Next.js,3d-product-viewer,advanced,React Three Fiber,Interactive 3D product page,"Three.js, GSAP, performance",https://github.com/ITomPoland/portfolio-itom https://github.com/Naresh-Khatri/3d-portfolio
@@ -35,8 +35,8 @@ id,track,repo,level,stack,build,skills,references
 34,4. Backend with Node.js and Bun,graphql-bookstore,intermediate,Apollo Server or GraphQL Yoga,Bookstore GraphQL API,"Schemas, resolvers, DataLoader",https://github.com/graphql-hive/graphql-yoga https://github.com/raulfdm/taco-api
 35,4. Backend with Node.js and Bun,file-upload-service,intermediate,"Node, S3/R2","Upload, resize and serve images","Multipart, presigned URLs",
 36,4. Backend with Node.js and Bun,rate-limiter,intermediate,"Node, Redis",Rate-limiting middleware package,"Token bucket, Redis",https://github.com/Saif-Mohammed1/modern-shop-platform https://github.com/Soju06/codex-lb
-37,4. Backend with Node.js and Bun,email-service,intermediate,"Node, Resend/Nodemailer, React Email",Transactional email microservice,"Templates, queues",https://github.com/Anil-matcha/open-agent-email https://github.com/BearStudio/start-ui-web
-38,4. Backend with Node.js and Bun,cron-job-runner,intermediate,"Bun, node-cron",Scheduled jobs with logs and retries,"Scheduling, idempotency",https://github.com/egeominotti/bunqueue https://github.com/P4sca1/cron-schedule
+37,4. Backend with Node.js and Bun,email-service,intermediate,"Node, Resend/Nodemailer, React Email",Transactional email microservice,"Templates, queues",https://github.com/BearStudio/start-ui-web https://github.com/ghostwright/phantom
+38,4. Backend with Node.js and Bun,cron-job-runner,intermediate,"Bun, node-cron",Scheduled jobs with logs and retries,"Scheduling, idempotency",https://github.com/egeominotti/bunqueue https://github.com/agronholm/apscheduler
 39,4. Backend with Node.js and Bun,api-gateway,advanced,"Node, Fastify","Gateway with routing, auth and caching","Proxies, caching, observability",https://github.com/IBM/mcp-context-forge
 40,4. Backend with Node.js and Bun,bun-cli-tool,beginner,"Bun, TypeScript",Developer CLI published to npm,"CLI args, packaging",https://github.com/can1357/oh-my-pi https://github.com/synthetic-sciences/openscience
 41,5. Databases and SQL,sql-practice-50,beginner,PostgreSQL,50 SQL exercises on a sample schema,"Joins, group by, window functions",https://github.com/kysely-org/kysely https://github.com/AkashSingh3031/The-Complete-FAANG-Preparation
@@ -64,7 +64,7 @@ id,track,repo,level,stack,build,skills,references
 63,7. Authentication and Security,rbac-admin,intermediate,"Next.js, Prisma",Role-based access control panel,"Permissions, middleware",https://github.com/zenstackhq/zenstack
 64,7. Authentication and Security,2fa-totp,intermediate,"Node, otplib",Two-factor auth with authenticator apps,"TOTP, QR codes, backup codes",https://github.com/Saif-Mohammed1/modern-shop-platform
 65,7. Authentication and Security,passkeys-demo,advanced,SimpleWebAuthn,Passwordless login with passkeys,WebAuthn,
-66,7. Authentication and Security,api-key-manager,intermediate,"Hono, PostgreSQL","Issue, hash and revoke API keys","Key hashing, scopes",
+66,7. Authentication and Security,api-key-manager,intermediate,"Hono, PostgreSQL","Issue, hash and revoke API keys","Key hashing, scopes",https://github.com/Johnson-Durui/Companion-Space
 67,7. Authentication and Security,owasp-top10-lab,advanced,Any,Deliberately vulnerable app plus the fixes,"OWASP Top 10, secure coding",https://github.com/OWASP/Nettacker https://github.com/DefectDojo/django-DefectDojo
 68,8. Full-Stack Applications,taskflow-api,intermediate,"FastAPI, PostgreSQL, Docker",Task manager backend,"REST, auth, Docker",https://github.com/hatchet-dev/hatchet
 69,8. Full-Stack Applications,taskflow-web,intermediate,"Next.js, TanStack Query",Frontend for taskflow-api,"API client, caching, forms",https://github.com/Razikus/supabase-nextjs-template
@@ -94,9 +94,9 @@ id,track,repo,level,stack,build,skills,references
 93,10. AI and LLM Integration,speech-to-notes,intermediate,"Python, Whisper",Transcribe meetings into summaries,"Audio, transcription",https://github.com/iskandaryv/meetingly-ai https://github.com/Badri467/DubFlow
 94,10. AI and LLM Integration,ai-code-reviewer,advanced,"GitHub Actions, Claude API",Bot that reviews pull requests,"CI integration, diffs",https://github.com/ZaxbyHub/opencode-swarm https://github.com/0xfnzero/AI-Code-Tutorials
 95,10. AI and LLM Integration,support-ticket-classifier,intermediate,"FastAPI, Claude API",Route support emails by topic and urgency,"Classification, evals",https://github.com/haoranD/Awesome-Embodied-AI https://github.com/hanhuark/machine-learning-for-engineers
-96,10. AI and LLM Integration,llm-eval-harness,advanced,Python,Test prompts against a dataset,"Evals, regression testing",https://github.com/pydantic/logfire https://github.com/ombharatiya/ai-system-design-guide
+96,10. AI and LLM Integration,llm-eval-harness,advanced,Python,Test prompts against a dataset,"Evals, regression testing",https://github.com/ombharatiya/ai-system-design-guide https://github.com/pydantic/logfire
 97,"11. DevOps, Cloud and CI/CD",docker-compose-stack,beginner,Docker Compose,"App, database, cache and proxy in one file","Containers, networks, volumes",https://github.com/hunvreus/devpush https://github.com/vargasjona/fastapi-alembic-sqlmodel-async
-98,"11. DevOps, Cloud and CI/CD",github-actions-ci,beginner,GitHub Actions,"Lint, test and build on every push","CI pipelines, caching",https://github.com/oven-sh/setup-bun https://github.com/randifajar/developer-portfolio
+98,"11. DevOps, Cloud and CI/CD",github-actions-ci,beginner,GitHub Actions,"Lint, test and build on every push","CI pipelines, caching",https://github.com/oven-sh/setup-bun https://github.com/paiml/python_devops_book
 99,"11. DevOps, Cloud and CI/CD",nginx-reverse-proxy,intermediate,"Nginx, Let's Encrypt",HTTPS reverse proxy for several apps,"TLS, proxying",https://github.com/edo92/AWS-ECS-Pipeline
 100,"11. DevOps, Cloud and CI/CD",k8s-hello-cluster,advanced,"Kubernetes, Helm",Deploy taskflow to a local cluster,"Pods, services, Helm",https://github.com/fastapi-mvc/fastapi-mvc
 101,"11. DevOps, Cloud and CI/CD",terraform-aws-basics,advanced,"Terraform, AWS","VPC, database and container service as code","IaC, state",https://github.com/davidzajac1/zillacode

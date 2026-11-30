@@ -4,7 +4,7 @@
 
 **Summary:** ✅ passing: 20
 
-_Updated 2026-11-24 by `scripts/build_dashboard.py`. Report-only checks (format, dependency audit) never mark a project as failing._
+_Updated 2026-11-30 by `scripts/build_dashboard.py`. Report-only checks (format, dependency audit) never mark a project as failing._
 
 | Project | Original | Category | Level | Stack | CI | Notes |
 |---|---|---|---|---|---|---|

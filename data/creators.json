@@ -7,7 +7,7 @@
     "description": "",
     "language": "Java",
     "topics": [],
-    "stars": 540,
+    "stars": 541,
     "license": "none (learn only)",
     "last_push": "2024-05-31"
   },
@@ -19,7 +19,7 @@
     "description": "",
     "language": "Java",
     "topics": [],
-    "stars": 479,
+    "stars": 480,
     "license": "none (learn only)",
     "last_push": "2024-08-06"
   },
@@ -84,7 +84,7 @@
       "software",
       "tutorials"
     ],
-    "stars": 1261,
+    "stars": 1266,
     "license": "MIT",
     "last_push": "2026-11-19"
   },
@@ -198,7 +198,7 @@
       "website-development",
       "website-template"
     ],
-    "stars": 1356,
+    "stars": 1359,
     "license": "none (learn only)",
     "last_push": "2026-11-15"
   },
@@ -279,6 +279,29 @@
   },
   {
     "creator": "CodeBucks (React, Next.js UI)",
+    "name": "codebucks27/Agency-website",
+    "url": "https://github.com/codebucks27/Agency-website",
+    "demo": "https://agency-website-eta.vercel.app/",
+    "description": "Agency Landing Page. It is build on top of the React JS, with styled-components and GSAP for smooth scrolling animations. Create this awesome website in React by following the tutorial given in the readme file.",
+    "language": "JavaScript",
+    "topics": [
+      "gsap",
+      "parallax",
+      "parallax-scrolling",
+      "react",
+      "reactjs",
+      "responsive",
+      "styled-components",
+      "webdevelopment",
+      "website",
+      "youtube"
+    ],
+    "stars": 250,
+    "license": "none (learn only)",
+    "last_push": "2026-11-15"
+  },
+  {
+    "creator": "CodeBucks (React, Next.js UI)",
     "name": "codebucks27/wibe-studio",
     "url": "https://github.com/codebucks27/wibe-studio",
     "demo": "https://wibe-studio.netlify.app/",
@@ -302,29 +325,6 @@
     "stars": 250,
     "license": "none (learn only)",
     "last_push": "2026-10-26"
-  },
-  {
-    "creator": "CodeBucks (React, Next.js UI)",
-    "name": "codebucks27/Agency-website",
-    "url": "https://github.com/codebucks27/Agency-website",
-    "demo": "https://agency-website-eta.vercel.app/",
-    "description": "Agency Landing Page. It is build on top of the React JS, with styled-components and GSAP for smooth scrolling animations. Create this awesome website in React by following the tutorial given in the readme file.",
-    "language": "JavaScript",
-    "topics": [
-      "gsap",
-      "parallax",
-      "parallax-scrolling",
-      "react",
-      "reactjs",
-      "responsive",
-      "styled-components",
-      "webdevelopment",
-      "website",
-      "youtube"
-    ],
-    "stars": 249,
-    "license": "none (learn only)",
-    "last_push": "2026-11-15"
   },
   {
     "creator": "CodeBucks (React, Next.js UI)",
@@ -372,7 +372,7 @@
       "tailwindcss",
       "threejs"
     ],
-    "stars": 156,
+    "stars": 157,
     "license": "none (learn only)",
     "last_push": "2026-11-15"
   },
@@ -617,7 +617,7 @@
       "tailwindcss",
       "website-development"
     ],
-    "stars": 42,
+    "stars": 43,
     "license": "none (learn only)",
     "last_push": "2024-10-29"
   },
@@ -754,7 +754,7 @@
     "description": "",
     "language": "TypeScript",
     "topics": [],
-    "stars": 8,
+    "stars": 9,
     "license": "none (learn only)",
     "last_push": "2024-04-02"
   },
@@ -788,7 +788,7 @@
       "javascript",
       "practice"
     ],
-    "stars": 98707,
+    "stars": 98798,
     "license": "MIT",
     "last_push": "2025-10-11"
   },
@@ -818,7 +818,7 @@
       "frontend",
       "mobile-development"
     ],
-    "stars": 9870,
+    "stars": 9874,
     "license": "none (learn only)",
     "last_push": "2026-10-26"
   },
@@ -842,7 +842,7 @@
     "description": "",
     "language": "TypeScript",
     "topics": [],
-    "stars": 503,
+    "stars": 502,
     "license": "none (learn only)",
     "last_push": "2024-06-29"
   },
@@ -866,7 +866,7 @@
     "description": "A sample application to deploy appwrite blog",
     "language": "JavaScript",
     "topics": [],
-    "stars": 218,
+    "stars": 215,
     "license": "none (learn only)",
     "last_push": "2024-03-30"
   },
@@ -878,7 +878,7 @@
     "description": "Created with StackBlitz ⚡️",
     "language": "HTML",
     "topics": [],
-    "stars": 195,
+    "stars": 191,
     "license": "none (learn only)",
     "last_push": "2023-12-14"
   },
@@ -890,7 +890,7 @@
     "description": "A web app to connect people on internet",
     "language": "TypeScript",
     "topics": [],
-    "stars": 97,
+    "stars": 96,
     "license": "none (learn only)",
     "last_push": "2024-02-27"
   },
@@ -902,7 +902,7 @@
     "description": "A modern bun framework that is easy and AI first",
     "language": "TypeScript",
     "topics": [],
-    "stars": 76,
+    "stars": 77,
     "license": "MIT",
     "last_push": "2026-08-20"
   },
@@ -918,7 +918,7 @@
       "reactjs",
       "threejs"
     ],
-    "stars": 7132,
+    "stars": 7133,
     "license": "none (learn only)",
     "last_push": "2024-10-29"
   },
@@ -936,7 +936,7 @@
       "reactjs",
       "redux"
     ],
-    "stars": 5119,
+    "stars": 5122,
     "license": "none (learn only)",
     "last_push": "2024-10-29"
   },
@@ -952,7 +952,7 @@
       "solidity",
       "web3"
     ],
-    "stars": 4242,
+    "stars": 4243,
     "license": "none (learn only)",
     "last_push": "2024-10-29"
   },
@@ -969,7 +969,7 @@
       "react-project",
       "reactjs"
     ],
-    "stars": 4127,
+    "stars": 4128,
     "license": "none (learn only)",
     "last_push": "2024-10-29"
   },
@@ -986,7 +986,7 @@
       "ui",
       "ux"
     ],
-    "stars": 3842,
+    "stars": 3843,
     "license": "none (learn only)",
     "last_push": "2024-05-20"
   },
@@ -1001,7 +1001,7 @@
       "aceternity",
       "nextjs"
     ],
-    "stars": 3660,
+    "stars": 3658,
     "license": "none (learn only)",
     "last_push": "2024-10-29"
   },
@@ -1033,7 +1033,7 @@
     "topics": [
       "nextjs14"
     ],
-    "stars": 3250,
+    "stars": 3252,
     "license": "MIT",
     "last_push": "2026-02-17"
   },
@@ -1050,7 +1050,7 @@
       "syncfusion",
       "syncfusion-ej2"
     ],
-    "stars": 3119,
+    "stars": 3118,
     "license": "AGPL-3.0",
     "last_push": "2024-10-29"
   },
@@ -1066,7 +1066,7 @@
       "nextjs",
       "nextjs14"
     ],
-    "stars": 2956,
+    "stars": 2955,
     "license": "none (learn only)",
     "last_push": "2024-06-30"
   },
@@ -1083,7 +1083,7 @@
       "tailwindcss",
       "twilio"
     ],
-    "stars": 2710,
+    "stars": 2709,
     "license": "none (learn only)",
     "last_push": "2024-07-22"
   },
@@ -1116,7 +1116,7 @@
       "nativewind",
       "react-native"
     ],
-    "stars": 2366,
+    "stars": 2365,
     "license": "none (learn only)",
     "last_push": "2024-06-24"
   },
@@ -1137,7 +1137,7 @@
       "stripe",
       "stripe-api"
     ],
-    "stars": 2314,
+    "stars": 2315,
     "license": "none (learn only)",
     "last_push": "2024-03-05"
   },
@@ -1154,7 +1154,7 @@
       "reactnative",
       "uber-clone"
     ],
-    "stars": 2212,
+    "stars": 2218,
     "license": "none (learn only)",
     "last_push": "2024-10-29"
   },
@@ -1170,7 +1170,7 @@
       "reactjs",
       "sanity-io"
     ],
-    "stars": 2088,
+    "stars": 2087,
     "license": "none (learn only)",
     "last_push": "2024-05-03"
   },
@@ -1187,7 +1187,7 @@
       "nextjs",
       "nextjs13"
     ],
-    "stars": 1876,
+    "stars": 1875,
     "license": "none (learn only)",
     "last_push": "2024-07-02"
   },
@@ -1203,7 +1203,7 @@
       "reactjs",
       "tailwindcss-v4"
     ],
-    "stars": 1845,
+    "stars": 1844,
     "license": "none (learn only)",
     "last_push": "2025-06-06"
   },
@@ -1220,7 +1220,7 @@
       "sanity",
       "sanity-io"
     ],
-    "stars": 1727,
+    "stars": 1726,
     "license": "none (learn only)",
     "last_push": "2023-12-21"
   },
@@ -1254,7 +1254,7 @@
       "nextjs13-4",
       "nextjs13-app-router"
     ],
-    "stars": 1600,
+    "stars": 1599,
     "license": "none (learn only)",
     "last_push": "2024-04-03"
   },
@@ -1270,7 +1270,7 @@
       "react",
       "reactjs"
     ],
-    "stars": 1493,
+    "stars": 1492,
     "license": "none (learn only)",
     "last_push": "2024-06-20"
   },
@@ -1287,7 +1287,7 @@
       "tailwind",
       "tailwindcss"
     ],
-    "stars": 1489,
+    "stars": 1488,
     "license": "none (learn only)",
     "last_push": "2024-05-19"
   },
@@ -1322,7 +1322,7 @@
       "rapidapi",
       "reactjs"
     ],
-    "stars": 1465,
+    "stars": 1464,
     "license": "none (learn only)",
     "last_push": "2024-05-07"
   },
@@ -1337,7 +1337,7 @@
       "ai",
       "chatgpt"
     ],
-    "stars": 1417,
+    "stars": 1415,
     "license": "none (learn only)",
     "last_push": "2024-04-16"
   },
@@ -1355,7 +1355,7 @@
       "nextjs",
       "saas"
     ],
-    "stars": 1366,
+    "stars": 1367,
     "license": "none (learn only)",
     "last_push": "2024-07-23"
   },
@@ -1404,7 +1404,7 @@
       "liveblocks",
       "nextjs14"
     ],
-    "stars": 1266,
+    "stars": 1267,
     "license": "none (learn only)",
     "last_push": "2024-04-04"
   },
@@ -1452,7 +1452,7 @@
       "nextjs",
       "reactjs"
     ],
-    "stars": 1154,
+    "stars": 1153,
     "license": "none (learn only)",
     "last_push": "2024-10-29"
   },
@@ -1503,6 +1503,22 @@
     "stars": 979,
     "license": "none (learn only)",
     "last_push": "2024-02-02"
+  },
+  {
+    "creator": "JavaScript Mastery (Next.js, React, full-stack)",
+    "name": "adrianhajdin/event_platform",
+    "url": "https://github.com/adrianhajdin/event_platform",
+    "demo": "https://event-platform-4yc7.vercel.app/",
+    "description": "Build an event organization web app like Eventbrite or Meetup with authentication, event management, search, filtering, categories, checkout, and payments using Next JS 14, Tailwind CSS, Shadcn, React Hook Form, Zod, Uploadthing, React-Datepicker, Mongoose, Clerk, and Stripe.",
+    "language": "TypeScript",
+    "topics": [
+      "clerk",
+      "next14",
+      "server-actions"
+    ],
+    "stars": 959,
+    "license": "none (learn only)",
+    "last_push": "2024-07-20"
   },
   {
     "creator": "JavaScript Mastery (Next.js, React, full-stack)",
@@ -1561,7 +1577,7 @@
       "expo",
       "react-native"
     ],
-    "stars": 789,
+    "stars": 791,
     "license": "none (learn only)",
     "last_push": "2025-08-07"
   },
@@ -1611,7 +1627,7 @@
       "docker-image",
       "dockerfile"
     ],
-    "stars": 728,
+    "stars": 729,
     "license": "none (learn only)",
     "last_push": "2024-01-05"
   },
@@ -1643,7 +1659,7 @@
       "reactjs",
       "threejs"
     ],
-    "stars": 658,
+    "stars": 659,
     "license": "none (learn only)",
     "last_push": "2025-04-11"
   },
@@ -1703,7 +1719,7 @@
       "nextjs",
       "vapi"
     ],
-    "stars": 576,
+    "stars": 575,
     "license": "none (learn only)",
     "last_push": "2025-03-29"
   },
@@ -1722,6 +1738,24 @@
     "stars": 559,
     "license": "none (learn only)",
     "last_push": "2025-01-11"
+  },
+  {
+    "creator": "JavaScript Mastery (Next.js, React, full-stack)",
+    "name": "adrianhajdin/collaborative-editor",
+    "url": "https://github.com/adrianhajdin/collaborative-editor",
+    "demo": "https://jsm-live-docs.vercel.app",
+    "description": "Learn how to build any collaborative application by building LiveDocs, an improved Google Docs that manages millions of collaborators in real-time.",
+    "language": "TypeScript",
+    "topics": [
+      "clerk",
+      "liveblocks",
+      "nextjs",
+      "nextjs14",
+      "sentry"
+    ],
+    "stars": 546,
+    "license": "none (learn only)",
+    "last_push": "2024-10-29"
   },
   {
     "creator": "JavaScript Mastery (Next.js, React, full-stack)",
@@ -1789,7 +1823,7 @@
       "vapi",
       "vapi-ai"
     ],
-    "stars": 447,
+    "stars": 448,
     "license": "none (learn only)",
     "last_push": "2025-05-23"
   },
@@ -1827,7 +1861,7 @@
       "ui",
       "vite"
     ],
-    "stars": 388,
+    "stars": 392,
     "license": "none (learn only)",
     "last_push": "2025-06-20"
   },
@@ -1846,7 +1880,7 @@
       "typescript",
       "vite"
     ],
-    "stars": 380,
+    "stars": 381,
     "license": "none (learn only)",
     "last_push": "2026-02-13"
   },
@@ -1865,7 +1899,7 @@
       "react",
       "triggerdev"
     ],
-    "stars": 360,
+    "stars": 361,
     "license": "none (learn only)",
     "last_push": "2026-05-01"
   },
@@ -1897,7 +1931,7 @@
       "react",
       "react-router-v7"
     ],
-    "stars": 231,
+    "stars": 230,
     "license": "none (learn only)",
     "last_push": "2025-06-06"
   },
@@ -1990,7 +2024,7 @@
       "tradingview",
       "typescript"
     ],
-    "stars": 151,
+    "stars": 154,
     "license": "none (learn only)",
     "last_push": "2026-01-07"
   },
@@ -2084,7 +2118,7 @@
       "nextjs16",
       "supabase"
     ],
-    "stars": 112,
+    "stars": 113,
     "license": "none (learn only)",
     "last_push": "2026-10-02"
   },
@@ -2180,6 +2214,22 @@
   },
   {
     "creator": "JavaScript Mastery (Next.js, React, full-stack)",
+    "name": "adrianhajdin/jsmastery_gsap_course_playground",
+    "url": "https://github.com/adrianhajdin/jsmastery_gsap_course_playground",
+    "demo": "https://jsmastery.com",
+    "description": "JS Mastery GSAP Course Playground",
+    "language": "HTML",
+    "topics": [
+      "animation",
+      "gsap",
+      "motion"
+    ],
+    "stars": 30,
+    "license": "none (learn only)",
+    "last_push": "2025-06-18"
+  },
+  {
+    "creator": "JavaScript Mastery (Next.js, React, full-stack)",
     "name": "adrianhajdin/classroom-backend",
     "url": "https://github.com/adrianhajdin/classroom-backend",
     "demo": "https://jsmastery.com",
@@ -2196,22 +2246,6 @@
     "stars": 29,
     "license": "none (learn only)",
     "last_push": "2026-01-13"
-  },
-  {
-    "creator": "JavaScript Mastery (Next.js, React, full-stack)",
-    "name": "adrianhajdin/jsmastery_gsap_course_playground",
-    "url": "https://github.com/adrianhajdin/jsmastery_gsap_course_playground",
-    "demo": "https://jsmastery.com",
-    "description": "JS Mastery GSAP Course Playground",
-    "language": "HTML",
-    "topics": [
-      "animation",
-      "gsap",
-      "motion"
-    ],
-    "stars": 29,
-    "license": "none (learn only)",
-    "last_push": "2025-06-18"
   },
   {
     "creator": "JavaScript Mastery (Next.js, React, full-stack)",
@@ -2265,9 +2299,9 @@
     "description": "Simple, expected, and deterministic best-match sorting of an array in JavaScript",
     "language": "TypeScript",
     "topics": [],
-    "stars": 4116,
+    "stars": 4115,
     "license": "MIT",
-    "last_push": "2026-11-07"
+    "last_push": "2026-11-25"
   },
   {
     "creator": "Kent C. Dodds (React)",
@@ -2302,9 +2336,9 @@
       "typescript",
       "website"
     ],
-    "stars": 2500,
+    "stars": 2499,
     "license": "none (learn only)",
-    "last_push": "2026-11-02"
+    "last_push": "2026-11-28"
   },
   {
     "creator": "Kent C. Dodds (React)",
@@ -2540,7 +2574,7 @@
       "tailwindcss",
       "vercel"
     ],
-    "stars": 7580,
+    "stars": 7573,
     "license": "none (learn only)",
     "last_push": "2026-11-16"
   },
@@ -2555,7 +2589,7 @@
       "reactjs",
       "vim"
     ],
-    "stars": 875,
+    "stars": 874,
     "license": "none (learn only)",
     "last_push": "2024-10-07"
   },
@@ -2569,7 +2603,7 @@
     "topics": [
       "nextjs"
     ],
-    "stars": 829,
+    "stars": 828,
     "license": "none (learn only)",
     "last_push": "2026-07-16"
   },
@@ -2584,7 +2618,7 @@
       "nextjs",
       "postgres"
     ],
-    "stars": 721,
+    "stars": 722,
     "license": "none (learn only)",
     "last_push": "2025-12-12"
   },
@@ -2674,7 +2708,7 @@
     "topics": [
       "hacktoberfest"
     ],
-    "stars": 255,
+    "stars": 257,
     "license": "none (learn only)",
     "last_push": "2024-08-21"
   },
@@ -3002,9 +3036,9 @@
       "trpc",
       "vite"
     ],
-    "stars": 6113,
+    "stars": 6111,
     "license": "MIT",
-    "last_push": "2026-11-20"
+    "last_push": "2026-11-28"
   },
   {
     "creator": "Theo / t3.gg (Next.js T3 stack)",
@@ -3026,7 +3060,7 @@
     "description": "A modern ecommerce platform built with Next.js, TypeScript, Postgres, Prisma & ShadCN",
     "language": "TypeScript",
     "topics": [],
-    "stars": 332,
+    "stars": 333,
     "license": "none (learn only)",
     "last_push": "2025-08-22"
   },
@@ -3050,7 +3084,7 @@
     "description": "Knowledge hub for developers for snippets, prompts, commands and more",
     "language": "TypeScript",
     "topics": [],
-    "stars": 131,
+    "stars": 132,
     "license": "MIT",
     "last_push": "2026-11-01"
   },
@@ -3098,7 +3132,7 @@
     "description": "Simple crypto price listing app",
     "language": "JavaScript",
     "topics": [],
-    "stars": 40,
+    "stars": 41,
     "license": "none (learn only)",
     "last_push": "2025-06-03"
   },
@@ -3110,7 +3144,7 @@
     "description": "Portfolio website with projects and blog posts",
     "language": "TypeScript",
     "topics": [],
-    "stars": 35,
+    "stars": 36,
     "license": "none (learn only)",
     "last_push": "2025-06-12"
   },
@@ -3134,7 +3168,7 @@
     "description": "React frontend for IdeaDrop app",
     "language": "TypeScript",
     "topics": [],
-    "stars": 24,
+    "stars": 25,
     "license": "none (learn only)",
     "last_push": "2025-06-30"
   },
@@ -3172,7 +3206,7 @@
     "topics": [],
     "stars": 10,
     "license": "none (learn only)",
-    "last_push": "2026-11-22"
+    "last_push": "2026-11-28"
   },
   {
     "creator": "codewithsadee (HTML/CSS/JS sites)",
@@ -3189,7 +3223,7 @@
       "portfolio",
       "portfolio-website"
     ],
-    "stars": 8176,
+    "stars": 8179,
     "license": "MIT",
     "last_push": "2025-06-12"
   },
@@ -3204,7 +3238,7 @@
       "ecommerce-website",
       "responsive-website"
     ],
-    "stars": 1637,
+    "stars": 1638,
     "license": "none (learn only)",
     "last_push": "2024-08-07"
   },
@@ -3219,7 +3253,7 @@
       "responsive-website",
       "restaurant-website"
     ],
-    "stars": 579,
+    "stars": 580,
     "license": "MIT",
     "last_push": "2025-02-15"
   },
@@ -3264,7 +3298,7 @@
       "responsive-website",
       "restaurant-website"
     ],
-    "stars": 283,
+    "stars": 284,
     "license": "none (learn only)",
     "last_push": "2024-07-25"
   },
@@ -3339,7 +3373,7 @@
       "car-rental-website",
       "responsive-website"
     ],
-    "stars": 200,
+    "stars": 201,
     "license": "none (learn only)",
     "last_push": "2024-02-05"
   },
@@ -3354,7 +3388,7 @@
       "ecommerce-website",
       "responsive-website"
     ],
-    "stars": 182,
+    "stars": 183,
     "license": "none (learn only)",
     "last_push": "2024-05-05"
   },
@@ -3384,7 +3418,7 @@
       "fitness-website",
       "responsive-website"
     ],
-    "stars": 168,
+    "stars": 169,
     "license": "none (learn only)",
     "last_push": "2024-05-30"
   },
@@ -3429,7 +3463,7 @@
       "blog-website",
       "responsive-website"
     ],
-    "stars": 149,
+    "stars": 150,
     "license": "none (learn only)",
     "last_push": "2024-03-13"
   },
@@ -3459,7 +3493,7 @@
       "education-website",
       "responsive-website"
     ],
-    "stars": 111,
+    "stars": 110,
     "license": "MIT",
     "last_push": "2024-05-05"
   },
@@ -3502,9 +3536,9 @@
       "react",
       "teachers"
     ],
-    "stars": 459567,
+    "stars": 459758,
     "license": "BSD-3-Clause",
-    "last_push": "2026-11-24"
+    "last_push": "2026-11-30"
   },
   {
     "creator": "freeCodeCamp (courses)",
@@ -3524,9 +3558,9 @@
       "offline",
       "pwa"
     ],
-    "stars": 39658,
+    "stars": 39677,
     "license": "MPL-2.0",
-    "last_push": "2026-11-23"
+    "last_push": "2026-11-30"
   },
   {
     "creator": "freeCodeCamp (courses)",
@@ -3542,9 +3576,9 @@
       "flutter-app",
       "freecodecamp"
     ],
-    "stars": 588,
+    "stars": 589,
     "license": "BSD-3-Clause",
-    "last_push": "2026-11-24"
+    "last_push": "2026-11-30"
   },
   {
     "creator": "freeCodeCamp (courses)",
@@ -3577,7 +3611,7 @@
     ],
     "stars": 167,
     "license": "BSD-3-Clause",
-    "last_push": "2026-11-24"
+    "last_push": "2026-11-28"
   },
   {
     "creator": "freeCodeCamp (courses)",
@@ -3590,9 +3624,9 @@
       "docs",
       "freecodecamp"
     ],
-    "stars": 163,
+    "stars": 162,
     "license": "BSD-3-Clause",
-    "last_push": "2026-11-24"
+    "last_push": "2026-11-30"
   },
   {
     "creator": "freeCodeCamp (courses)",
@@ -3604,7 +3638,7 @@
     "topics": [],
     "stars": 86,
     "license": "BSD-3-Clause",
-    "last_push": "2026-11-16"
+    "last_push": "2026-11-24"
   },
   {
     "creator": "freeCodeCamp (courses)",
@@ -3616,7 +3650,7 @@
     "topics": [],
     "stars": 80,
     "license": "BSD-3-Clause",
-    "last_push": "2026-11-24"
+    "last_push": "2026-11-30"
   },
   {
     "creator": "freeCodeCamp (courses)",
@@ -3645,7 +3679,7 @@
     "topics": [],
     "stars": 65,
     "license": "BSD-3-Clause",
-    "last_push": "2026-11-24"
+    "last_push": "2026-11-30"
   },
   {
     "creator": "freeCodeCamp (courses)",
@@ -3674,7 +3708,7 @@
     ],
     "stars": 37,
     "license": "BSD-3-Clause",
-    "last_push": "2026-11-21"
+    "last_push": "2026-11-30"
   },
   {
     "creator": "freeCodeCamp (courses)",
@@ -3703,7 +3737,7 @@
     ],
     "stars": 20,
     "license": "BSD-3-Clause",
-    "last_push": "2026-11-20"
+    "last_push": "2026-11-25"
   },
   {
     "creator": "freeCodeCamp (courses)",
@@ -3732,7 +3766,7 @@
     ],
     "stars": 8,
     "license": "BSD-3-Clause",
-    "last_push": "2026-11-23"
+    "last_push": "2026-11-30"
   },
   {
     "creator": "freeCodeCamp (courses)",
@@ -3768,7 +3802,7 @@
     "topics": [],
     "stars": 5,
     "license": "BSD-3-Clause",
-    "last_push": "2026-11-24"
+    "last_push": "2026-11-30"
   },
   {
     "creator": "freeCodeCamp (courses)",
@@ -3780,7 +3814,7 @@
     "topics": [],
     "stars": 5,
     "license": "none (learn only)",
-    "last_push": "2026-11-24"
+    "last_push": "2026-11-25"
   },
   {
     "creator": "midudev (JS, Next.js)",
@@ -3798,7 +3832,7 @@
       "react-prueba-tecnica",
       "reactjs"
     ],
-    "stars": 7831,
+    "stars": 7832,
     "license": "MIT",
     "last_push": "2026-11-03"
   },
@@ -3810,9 +3844,9 @@
     "description": "One command. Your entire AI skill stack. Installed.",
     "language": "Ruby",
     "topics": [],
-    "stars": 7016,
+    "stars": 7019,
     "license": "none (learn only)",
-    "last_push": "2026-11-23"
+    "last_push": "2026-11-29"
   },
   {
     "creator": "midudev (JS, Next.js)",
@@ -3830,7 +3864,7 @@
       "programadores",
       "software"
     ],
-    "stars": 6304,
+    "stars": 6340,
     "license": "none (learn only)",
     "last_push": "2026-10-07"
   },
@@ -3844,7 +3878,7 @@
     "topics": [
       "bootcamp"
     ],
-    "stars": 4750,
+    "stars": 4756,
     "license": "none (learn only)",
     "last_push": "2026-07-02"
   },
@@ -3856,7 +3890,7 @@
     "description": "100 proyectos de JavaScript con código y vídeos. ¡Gratis!",
     "language": "HTML",
     "topics": [],
-    "stars": 2718,
+    "stars": 2722,
     "license": "none (learn only)",
     "last_push": "2026-09-30"
   },
@@ -3870,7 +3904,7 @@
     "topics": [
       "la-velada"
     ],
-    "stars": 1851,
+    "stars": 1852,
     "license": "none (learn only)",
     "last_push": "2026-08-30"
   },
@@ -3888,7 +3922,7 @@
       "node",
       "nodejs"
     ],
-    "stars": 1692,
+    "stars": 1693,
     "license": "none (learn only)",
     "last_push": "2026-04-10"
   },
@@ -3907,7 +3941,7 @@
       "tailwind",
       "tailwindcss"
     ],
-    "stars": 1539,
+    "stars": 1541,
     "license": "MIT",
     "last_push": "2026-09-30"
   },
@@ -3923,9 +3957,9 @@
       "readme-md",
       "readme-template"
     ],
-    "stars": 1481,
+    "stars": 1483,
     "license": "none (learn only)",
-    "last_push": "2026-11-24"
+    "last_push": "2026-11-28"
   },
   {
     "creator": "midudev (JS, Next.js)",
@@ -3950,7 +3984,7 @@
     "description": "A minimalist portafolio configurable via one JSON",
     "language": "Astro",
     "topics": [],
-    "stars": 958,
+    "stars": 959,
     "license": "MIT",
     "last_push": "2026-11-03"
   },
@@ -3969,7 +4003,7 @@
       "webgpu",
       "webgpu-ai"
     ],
-    "stars": 805,
+    "stars": 812,
     "license": "MIT",
     "last_push": "2026-10-24"
   },
@@ -3993,7 +4027,7 @@
     "description": "Can I Run AI",
     "language": "TypeScript",
     "topics": [],
-    "stars": 573,
+    "stars": 580,
     "license": "none (learn only)",
     "last_push": "2026-11-23"
   },
@@ -4026,7 +4060,7 @@
       "vscode",
       "vscode-extension"
     ],
-    "stars": 313,
+    "stars": 312,
     "license": "Apache-2.0",
     "last_push": "2026-11-04"
   },
@@ -4044,9 +4078,9 @@
       "claude-code-plugin",
       "prompt-queue"
     ],
-    "stars": 293,
+    "stars": 297,
     "license": "MIT",
-    "last_push": "2026-11-18"
+    "last_push": "2026-11-24"
   },
   {
     "creator": "midudev (JS, Next.js)",
@@ -4095,7 +4129,7 @@
       "algorithms-datastructures",
       "data-structures"
     ],
-    "stars": 226,
+    "stars": 227,
     "license": "none (learn only)",
     "last_push": "2026-11-03"
   },
@@ -4107,7 +4141,7 @@
     "description": "Landing de Arko, restaurante nikkei de Barcelona: un paseo en vídeo por el local al hacer scroll, generado con Higgsfield MCP y Claude Code. Astro, GSAP, Lenis y Cloudflare Workers.",
     "language": "Astro",
     "topics": [],
-    "stars": 208,
+    "stars": 209,
     "license": "none (learn only)",
     "last_push": "2026-10-07"
   },
@@ -4123,7 +4157,7 @@
       "video",
       "video-subtitles"
     ],
-    "stars": 183,
+    "stars": 185,
     "license": "none (learn only)",
     "last_push": "2026-11-23"
   },
@@ -4150,7 +4184,7 @@
     "description": "",
     "language": "Astro",
     "topics": [],
-    "stars": 155,
+    "stars": 156,
     "license": "none (learn only)",
     "last_push": "2025-06-17"
   },
@@ -4184,7 +4218,7 @@
       "jsconf",
       "jsconf-es"
     ],
-    "stars": 137,
+    "stars": 138,
     "license": "none (learn only)",
     "last_push": "2026-11-16"
   },
@@ -4215,9 +4249,9 @@
       "supabase",
       "tailwindcss"
     ],
-    "stars": 128,
+    "stars": 126,
     "license": "none (learn only)",
-    "last_push": "2026-11-24"
+    "last_push": "2026-11-27"
   },
   {
     "creator": "midudev (JS, Next.js)",
@@ -4287,12 +4321,12 @@
     "name": "midudev/midu.link",
     "url": "https://github.com/midudev/midu.link",
     "demo": "https://midu.link",
-    "description": "Create shorten urls easily with Cloudfare Workers",
+    "description": "Short urls for sharing",
     "language": "Astro",
     "topics": [],
-    "stars": 81,
+    "stars": 82,
     "license": "none (learn only)",
-    "last_push": "2026-11-24"
+    "last_push": "2026-11-26"
   },
   {
     "creator": "midudev (JS, Next.js)",
@@ -4305,7 +4339,7 @@
       "free-ai",
       "free-ai-models"
     ],
-    "stars": 75,
+    "stars": 76,
     "license": "none (learn only)",
     "last_push": "2026-11-05"
   },
@@ -4377,9 +4411,9 @@
     "description": "Taller IA + Programación para MWC Barcelona",
     "language": "TypeScript",
     "topics": [],
-    "stars": 17,
+    "stars": 19,
     "license": "none (learn only)",
-    "last_push": "2026-11-24"
+    "last_push": "2026-11-26"
   },
   {
     "creator": "midudev (JS, Next.js)",
@@ -4393,6 +4427,6 @@
     ],
     "stars": 11,
     "license": "none (learn only)",
-    "last_push": "2026-11-03"
+    "last_push": "2026-11-25"
   }
 ]
