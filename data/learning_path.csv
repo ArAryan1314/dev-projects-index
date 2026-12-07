@@ -41,7 +41,7 @@ id,track,repo,level,stack,build,skills,references
 40,4. Backend with Node.js and Bun,bun-cli-tool,beginner,"Bun, TypeScript",Developer CLI published to npm,"CLI args, packaging",https://github.com/can1357/oh-my-pi https://github.com/synthetic-sciences/openscience
 41,5. Databases and SQL,sql-practice-50,beginner,PostgreSQL,50 SQL exercises on a sample schema,"Joins, group by, window functions",https://github.com/kysely-org/kysely https://github.com/AkashSingh3031/The-Complete-FAANG-Preparation
 42,5. Databases and SQL,prisma-blog-schema,beginner,"Prisma, PostgreSQL",Relational schema with migrations and seeds,"Relations, migrations",https://github.com/zenstackhq/zenstack https://github.com/aeria-org/aeria
-43,5. Databases and SQL,drizzle-saas-db,intermediate,"Drizzle, PostgreSQL",Multi-tenant SaaS schema,"Tenancy, indexes",https://github.com/mugnavo/cove https://github.com/VityaSchel/lufin
+43,5. Databases and SQL,drizzle-saas-db,intermediate,"Drizzle, PostgreSQL",Multi-tenant SaaS schema,"Tenancy, indexes",https://github.com/mugnavo/cove https://github.com/almeidazs/better-drizzle
 44,5. Databases and SQL,mongodb-reviews-api,intermediate,"MongoDB, Mongoose",Product reviews API,"Document modeling, aggregation",https://github.com/mouredev/Hello-Python https://github.com/async-labs/saas
 45,5. Databases and SQL,redis-cache-demo,intermediate,Redis,Cache layer for a slow API,"TTL, cache invalidation",https://github.com/benavlabs/FastAPI-boilerplate https://github.com/long2ice/fastapi-cache
 46,5. Databases and SQL,full-text-search,intermediate,PostgreSQL or Meilisearch,Search over articles with ranking,"Full-text search, indexes",https://github.com/supabase-community/nextjs-openai-doc-search
@@ -60,7 +60,7 @@ id,track,repo,level,stack,build,skills,references
 59,6. API and Third-Party Integrations,cms-headless-site,intermediate,"Next.js, Strapi/Sanity/Payload",Marketing site driven by a headless CMS,"CMS integration, ISR",https://github.com/9d8dev/next-wp https://github.com/alineacms/alinea
 60,6. API and Third-Party Integrations,whatsapp-cloud-bot,advanced,"Node, WhatsApp Cloud API",Order-status bot over WhatsApp,"Meta APIs, webhooks",https://github.com/krypton-byte/neonize
 61,7. Authentication and Security,jwt-auth-api,beginner,Node or FastAPI,"Sign-up, login and refresh tokens","Hashing, JWT, refresh rotation",https://github.com/yezz123/authx https://github.com/tweneboah/Full-Stack-Web-Development-Bootcamp-Course
-62,7. Authentication and Security,oauth-social-login,intermediate,"Next.js, Auth.js/Better Auth",Google and GitHub login,"OAuth 2.0, sessions",https://github.com/rest-sh/restish https://github.com/opencoredev/social-sdk
+62,7. Authentication and Security,oauth-social-login,intermediate,"Next.js, Auth.js/Better Auth",Google and GitHub login,"OAuth 2.0, sessions",https://github.com/rest-sh/restish https://github.com/zj-unicom-ai/UniEmployee
 63,7. Authentication and Security,rbac-admin,intermediate,"Next.js, Prisma",Role-based access control panel,"Permissions, middleware",https://github.com/zenstackhq/zenstack
 64,7. Authentication and Security,2fa-totp,intermediate,"Node, otplib",Two-factor auth with authenticator apps,"TOTP, QR codes, backup codes",https://github.com/Saif-Mohammed1/modern-shop-platform
 65,7. Authentication and Security,passkeys-demo,advanced,SimpleWebAuthn,Passwordless login with passkeys,WebAuthn,
@@ -72,7 +72,7 @@ id,track,repo,level,stack,build,skills,references
 71,8. Full-Stack Applications,url-shortener-saas,intermediate,"Next.js, Redis",Short links with click analytics,"Redirects, analytics",
 72,8. Full-Stack Applications,job-board,intermediate,MERN,Job board with search and filters,"Search, filters, auth",https://github.com/feder-cr/Jobs_Applier_AI_Agent
 73,8. Full-Stack Applications,lms-mini,advanced,"Next.js, Stripe, Supabase",Course platform with paid enrollment,"Payments, video, access control",https://github.com/guillermoscript/lms-front
-74,8. Full-Stack Applications,social-feed,advanced,"Next.js, PostgreSQL","Posts, likes, follows and infinite scroll","Feeds, pagination",https://github.com/merikbest/twitter-spring-reactjs https://github.com/yogyy/burungbiru
+74,8. Full-Stack Applications,social-feed,advanced,"Next.js, PostgreSQL","Posts, likes, follows and infinite scroll","Feeds, pagination",https://github.com/opencoredev/social-sdk https://github.com/merikbest/twitter-spring-reactjs
 75,8. Full-Stack Applications,invoice-generator,intermediate,"Next.js, react-pdf",Create and email invoices as PDFs,"PDF generation, email",
 76,8. Full-Stack Applications,event-ticketing,advanced,"Next.js, Stripe, QR",Sell tickets with QR check-in,"Payments, QR, concurrency",https://github.com/cenksari/react-ticketing-website-template
 77,8. Full-Stack Applications,saas-starter,advanced,"Next.js, Better Auth, Stripe, Prisma",Your own SaaS boilerplate,"Auth, billing, teams",https://github.com/boxyhq/saas-starter-kit https://github.com/Blazity/next-saas-starter
@@ -81,7 +81,7 @@ id,track,repo,level,stack,build,skills,references
 80,9. Real-Time and Messaging,realtime-chat,intermediate,"Bun, WebSockets, Redis",Chat rooms with typing indicators,"WebSockets, pub/sub",https://github.com/Sharkord/sharkord https://github.com/Timonwa/react-chat
 81,9. Real-Time and Messaging,socketio-whiteboard,intermediate,"Socket.IO, Canvas",Shared drawing board,"Broadcasting, canvas",
 82,9. Real-Time and Messaging,live-polls,beginner,"Next.js, SSE",Live voting with server-sent events,"SSE, live updates",
-83,9. Real-Time and Messaging,notification-center,intermediate,"Node, Redis Streams",In-app and push notifications,"Fan-out, web push",https://github.com/devswha/ovis https://github.com/better-notify/better-notify
+83,9. Real-Time and Messaging,notification-center,intermediate,"Node, Redis Streams",In-app and push notifications,"Fan-out, web push",https://github.com/ovis-sh/ovis https://github.com/better-notify/better-notify
 84,9. Real-Time and Messaging,collab-editor,advanced,"Yjs, WebSockets",Google-Docs-style shared editor,"CRDTs, presence",
 85,9. Real-Time and Messaging,video-call-webrtc,advanced,WebRTC,1:1 video calling,"Signaling, STUN/TURN",https://github.com/Sharkord/sharkord
 86,9. Real-Time and Messaging,kafka-order-pipeline,advanced,Kafka or RabbitMQ,Event-driven order processing,"Event sourcing, consumers",
@@ -116,7 +116,7 @@ id,track,repo,level,stack,build,skills,references
 115,13. Testing and Code Quality,lint-format-setup,beginner,"ESLint, Prettier, Ruff, Husky",Shared lint and format config,"Code quality, pre-commit",https://github.com/ixartz/Next-JS-Landing-Page-Starter-Template https://github.com/incluud/accessible-astro-starter
 116,14. Career and Interview Prep,dsa-in-typescript,beginner,TypeScript,Data structures and algorithms with tests,"DSA, complexity",https://github.com/arpit20adlakha/Data-Structure-Algorithms-LLD-HLD https://github.com/wislertt/leetcode-py
 117,14. Career and Interview Prep,leetcode-journal,beginner,Python or TypeScript,Daily problem solutions with notes,Problem solving,https://github.com/kdn251/interviews https://github.com/halfrost/LeetCode-Go
-118,14. Career and Interview Prep,system-design-notes,intermediate,"Markdown, diagrams","Design write-ups: URL shortener, chat, feed",System design,https://github.com/binhnguyennus/awesome-scalability https://github.com/armankhondker/best-system-design-resources
+118,14. Career and Interview Prep,system-design-notes,intermediate,"Markdown, diagrams","Design write-ups: URL shortener, chat, feed",System design,https://github.com/binhnguyennus/awesome-scalability https://github.com/kirilxd/swe-interview-coach
 119,14. Career and Interview Prep,frontend-interview-prep,intermediate,React,Machine-coding round practice apps,Frontend interviews,https://github.com/haizlin/fe-interview https://github.com/liyupi/mianshiya
 120,14. Career and Interview Prep,portfolio-site,beginner,Next.js,Portfolio linking every project above,"Personal brand, deployment",https://github.com/ncdai/chanhdai.com https://github.com/kremalicious/portfolio
 121,14. Career and Interview Prep,open-source-contribs,beginner,Git,Log of your PRs to other projects,"Git workflow, collaboration",https://github.com/ArslanYM/Free-Certifications https://github.com/first-contributions-ja/first-contributions-ja.github.io
